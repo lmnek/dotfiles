@@ -283,8 +283,6 @@ layout {
 
 spawn-at-startup "noctalia"
 
-spawn-at-startup "swaybg" "-c" "#1e1e2e"
-
 // clipboard history
 spawn-at-startup "wl-paste" "--type" "text"  "--watch" "cliphist" "store"
 spawn-at-startup "wl-paste" "--type" "image" "--watch" "cliphist" "store"
