@@ -6,7 +6,8 @@
 # stock wrapper from the nixpkgs package — its dir is in the binary's search path
 cmd=yazi-wrapper.sh
 default_dir=/home/lmnk/Downloads
-create_help_file=0
+# must stay 1: this is what creates the placeholder file you move around when saving
+create_help_file=1
 # -e must stay last: TERMCMD is prefixed to the yazi command
 env=TERMCMD=ghostty --class=com.lmnk.termfilechooser --title=termfilechooser -e
 open_mode=suggested
